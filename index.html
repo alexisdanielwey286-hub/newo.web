@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Newo Web Studio — Sitios web a la medida desde $1,000 USD</title>
+<meta name="description" content="Diseño y desarrollo de sitios web profesionales. Landing pages, sitios corporativos y tiendas en línea con entrega garantizada. Paquetes desde $1,000 USD.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0B0B0C">
+<link rel="canonical" href="https://newoweb.studio/">
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://newoweb.studio/">
+<meta property="og:title" content="Newo Web Studio — Sitios web a la medida desde $1,000 USD">
+<meta property="og:description" content="Diseño y desarrollo de sitios web profesionales. Landing pages, sitios corporativos y tiendas en línea con entrega garantizada. Paquetes desde $1,000 USD.">
+<meta property="og:image" content="https://newoweb.studio/assets/og-image.jpg">
+<meta property="og:locale" content="es_MX">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Newo Web Studio — Sitios web a la medida desde $1,000 USD">
+<meta name="twitter:description" content="Diseño y desarrollo de sitios web profesionales. Landing pages, sitios corporativos y tiendas en línea con entrega garantizada.">
+<meta name="twitter:image" content="https://newoweb.studio/assets/og-image.jpg">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230B0B0C'/%3E%3Cpath d='M14 20h6l6 22 6-22h4l6 22 6-22h6l-9 30h-6l-6-21-6 21h-6z' fill='%23FF6A2B'/%3E%3C/svg%3E" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfessionalService",
+  "name": "Newo Web Studio",
+  "url": "https://newoweb.studio/",
+  "email": "newoweb.studio@gmail.com",
+  "telephone": "+525540539656",
+  "areaServed": "Latinoamérica",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Ciudad de México",
+    "addressCountry": "MX"
+  },
+  "description": "Diseño y desarrollo de sitios web a la medida: landing pages, sitios corporativos y tiendas en línea.",
+  "priceRange": "$1,000 - $3,200 USD",
+  "sameAs": [
+    "https://instagram.com/newostudio.web",
+    "https://facebook.com/NewoStudioWeb"
+  ]
+}
+</script>
+</head>
+<body>
+
+<!-- ===================== INTRO / PRELOADER ===================== -->
+<div id="intro" class="intro" aria-hidden="true">
+  <canvas id="byteCanvas" class="intro__canvas"></canvas>
+  <div class="intro__content">
+    <div class="intro__logo">
+      <svg viewBox="0 0 64 64" class="intro__logo-svg">
+        <rect width="64" height="64" rx="16" fill="#0B0B0C" stroke="#FF6A2B" stroke-width="1.5"/>
+        <path d="M14 20h6l6 22 6-22h4l6 22 6-22h6l-9 30h-6l-6-21-6 21h-6z" fill="#FF6A2B"/>
+      </svg>
+      <span class="intro__wordmark">NEWO<span>WEB</span></span>
+    </div>
+    <p class="intro__tag">compilando tu próximo sitio<span class="intro__dots"><i>.</i><i>.</i><i>.</i></span></p>
+    <div class="intro__bar"><div class="intro__bar-fill" id="introBarFill"></div></div>
+  </div>
+  <button class="intro__skip" id="introSkip" type="button">Saltar intro</button>
+</div>
+
+<!-- ===================== HEADER ===================== -->
+<header class="site-header" id="siteHeader">
+  <div class="container header__inner">
+    <a href="#inicio" class="brand" aria-label="Newo Web — inicio">
+      <svg viewBox="0 0 64 64" class="brand__logo" width="40" height="40">
+        <rect width="64" height="64" rx="16" fill="#0B0B0C"/>
+        <path d="M14 20h6l6 22 6-22h4l6 22 6-22h6l-9 30h-6l-6-21-6 21h-6z" fill="#FF6A2B"/>
+      </svg>
+      <span class="brand__text">NEWO<span>WEB</span></span>
+    </a>
+
+    <nav class="nav" id="siteNav" aria-label="Navegación principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#stack">Stack</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#promociones">Promociones</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <a href="#contacto" class="btn btn--primary btn--sm header__cta">Cotizar mi sitio</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="inicio">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="heroSection">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__grid"></div>
+      <div class="hero__glow hero__glow--1"></div>
+      <div class="hero__glow hero__glow--2"></div>
+    </div>
+
+    <div class="container hero__inner">
+      <div class="hero__copy">
+        <span class="eyebrow">Estudio de desarrollo web · CDMX</span>
+        <h1>Un sitio web que carga rápido, se ve profesional y sí convierte visitas en clientes.</h1>
+        <p class="hero__lead">Diseñamos y programamos cada sitio desde cero: sin plantillas genéricas, sin código inflado. Código limpio, responsive real y una estructura pensada para que Google y tus clientes te encuentren.</p>
+
+        <div class="hero__actions">
+          <a href="#contacto" class="btn btn--primary btn--lg">Solicitar cotización</a>
+          <a href="#portafolio" class="btn btn--ghost btn--lg">Ver portafolio</a>
+        </div>
+
+        <div class="hero__stats">
+          <div class="hero__stat"><strong>48+</strong><span>sitios entregados</span></div>
+          <div class="hero__stat"><strong>10–20</strong><span>días de entrega</span></div>
+          <div class="hero__stat"><strong>90+</strong><span>score en Lighthouse</span></div>
+        </div>
+      </div>
+
+      <div class="hero__scene" id="heroScene">
+        <div class="laptop" id="laptop">
+          <div class="laptop__screen">
+            <div class="laptop__browser">
+              <div class="laptop__browser-bar">
+                <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+                <div class="laptop__url">newoweb.studio</div>
+              </div>
+              <div class="laptop__page">
+                <div class="laptop__nav">
+                  <span class="laptop__nav-logo">NEWO WEB</span>
+                  <span class="laptop__nav-link"></span>
+                  <span class="laptop__nav-link"></span>
+                  <span class="laptop__nav-btn"></span>
+                </div>
+                <div class="laptop__hero">
+                  <span class="laptop__title-line laptop__title-line--1"></span>
+                  <span class="laptop__title-line laptop__title-line--2"></span>
+                  <span class="laptop__cta"></span>
+                </div>
+                <div class="laptop__cards">
+                  <span class="laptop__card"></span>
+                  <span class="laptop__card"></span>
+                  <span class="laptop__card"></span>
+                </div>
+                <div class="laptop__cursor" id="laptopCursor">
+                  <svg width="18" height="18" viewBox="0 0 18 18"><path d="M1 1l6.5 15 2-6 6-2z" fill="#fff" stroke="#0B0B0C" stroke-width="1"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="laptop__base"></div>
+        </div>
+        <div class="hero__float hero__float--1">&lt;/&gt;</div>
+        <div class="hero__float hero__float--2">99.9% uptime</div>
+        <div class="hero__float hero__float--3">SSL activo</div>
+      </div>
+    </div>
+
+    <div class="hero__hint">mueve el cursor — la laptop responde</div>
+  </section>
+
+  <!-- ===================== DESCRIPCIÓN TÉCNICA / SERVICIOS ===================== -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <span class="section-eyebrow">Qué hacemos</span>
+      <h2 class="section-title">No vendemos plantillas, construimos sitios</h2>
+      <p class="section-lead">Cada proyecto pasa por diseño en Figma, maquetado semántico y desarrollo a la medida. Nada de constructores drag-and-drop cargados de scripts que no usas: el código que entregamos es tuyo, legible y documentado.</p>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF6A2B" stroke-width="1.8"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+          </div>
+          <h3>Landing pages</h3>
+          <p>Página única enfocada en una acción: agendar, comprar o cotizar. Ideal para campañas, lanzamientos o validar una idea de negocio rápido.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF6A2B" stroke-width="1.8"><path d="M3 9h18M3 15h18M9 3v18"/><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+          </div>
+          <h3>Sitios corporativos</h3>
+          <p>Varias secciones o páginas: quiénes somos, servicios, blog, contacto. Estructura pensada para SEO desde el primer día.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF6A2B" stroke-width="1.8"><circle cx="9" cy="20" r="1.3"/><circle cx="17" cy="20" r="1.3"/><path d="M2 3h2l2.6 12.6a2 2 0 0 0 2 1.6h7.8a2 2 0 0 0 2-1.6L21 7H6"/></svg>
+          </div>
+          <h3>Tiendas en línea</h3>
+          <p>Catálogo, carrito y pasarela de pago (Stripe, Mercado Pago o PayPal). Panel de administración para que subas productos sin tocar código.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#FF6A2B" stroke-width="1.8"><path d="M12 2l2.4 6.8H21l-5.6 4.2L17.6 20 12 15.8 6.4 20l2.2-7-5.6-4.2h6.6z"/></svg>
+          </div>
+          <h3>Rediseño y migración</h3>
+          <p>¿Tu sitio actual se ve viejo o carga lento? Lo reconstruimos manteniendo tu dominio, contenido y posicionamiento ya ganado.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STACK Y ESPECIFICACIONES (flip cards) ===================== -->
+  <section class="section section--dark" id="stack">
+    <div class="container">
+      <span class="section-eyebrow">Bajo el capó</span>
+      <h2 class="section-title">Stack y especificaciones técnicas</h2>
+      <p class="section-lead">Pasa el cursor (o toca en móvil) sobre cada tarjeta para ver el detalle técnico de lo que reciben tus proyectos.</p>
+
+      <div class="flip-grid">
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg>
+              <h3>Frontend</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>Frontend</h4>
+              <ul>
+                <li>HTML5 semántico + CSS3 (Grid/Flexbox)</li>
+                <li>JavaScript vanilla o React/Next.js según el proyecto</li>
+                <li>Animaciones con GSAP en sitios premium</li>
+                <li>Diseño responsive real: móvil, tablet y escritorio</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+              <h3>Backend &amp; CMS</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>Backend &amp; CMS</h4>
+              <ul>
+                <li>WordPress a medida o Node.js/Express para lógica propia</li>
+                <li>Panel de administración para editar textos e imágenes</li>
+                <li>Formularios conectados a correo, Sheets o CRM</li>
+                <li>Base de datos MySQL / MongoDB según el caso</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><path d="M12 2l7 4v6c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>
+              <h3>Seguridad</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>Seguridad</h4>
+              <ul>
+                <li>Certificado SSL incluido en todos los planes</li>
+                <li>Backups automáticos semanales los primeros 3 meses</li>
+                <li>Formularios protegidos contra spam (reCAPTCHA)</li>
+                <li>Buenas prácticas OWASP en formularios y pagos</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><path d="M13 2L3 14h7l-1 8 11-14h-7z"/></svg>
+              <h3>Rendimiento</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>Rendimiento</h4>
+              <ul>
+                <li>Imágenes optimizadas en WebP y carga diferida (lazy load)</li>
+                <li>CSS y JS minificados antes de la entrega</li>
+                <li>Meta de 90+ en Lighthouse (rendimiento y accesibilidad)</li>
+                <li>Hosting recomendado con CDN incluido</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              <h3>SEO</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>SEO on-page</h4>
+              <ul>
+                <li>Etiquetas title, meta description y encabezados jerárquicos</li>
+                <li>Datos estructurados (Schema.org) para negocios locales</li>
+                <li>Sitemap.xml y robots.txt configurados</li>
+                <li>Integración con Google Search Console y Analytics</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card">
+          <div class="flip-card__inner">
+            <div class="flip-card__face flip-card__face--front">
+              <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#FF6A2B" stroke-width="1.6"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 18h6"/></svg>
+              <h3>Soporte</h3>
+              <span class="flip-card__hint">ver detalle</span>
+            </div>
+            <div class="flip-card__face flip-card__face--back">
+              <h4>Soporte post-entrega</h4>
+              <ul>
+                <li>30 días de ajustes menores sin costo</li>
+                <li>Garantía de corrección de errores de programación (90 días)</li>
+                <li>Planes de mantenimiento mensual opcionales</li>
+                <li>Capacitación en video para administrar tu sitio</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFICIOS ===================== -->
+  <section class="section" id="beneficios">
+    <div class="container">
+      <span class="section-eyebrow">Por qué invertir en esto</span>
+      <h2 class="section-title">Un sitio bien hecho se paga solo</h2>
+
+      <div class="benefits">
+        <div class="benefit">
+          <span class="benefit__num">01</span>
+          <h3>Precisión en el diseño</h3>
+          <p>Nada se deja al "más o menos". Trabajamos con retícula de 8px, tipografía a escala y espaciados consistentes en cada sección, así el sitio se ve igual de cuidado en un iPhone que en un monitor de 27".</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit__num">02</span>
+          <h3>Código que dura</h3>
+          <p>No dependemos de constructores que dejan de darte soporte en dos años. Entregamos código estándar que cualquier desarrollador puede mantener después de nosotros si así lo decides.</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit__num">03</span>
+          <h3>Acompañamiento real</h3>
+          <p>Tienes un punto de contacto directo durante todo el proyecto, no un ticket en una cola. Respondemos por WhatsApp en horario laboral y avisamos si algo se va a retrasar, antes de que preguntes.</p>
+        </div>
+        <div class="benefit">
+          <span class="benefit__num">04</span>
+          <h3>Garantía por escrito</h3>
+          <p>Todo proyecto queda documentado en una cotización con alcance, tiempos y entregables firmados. Si algo no corresponde a lo acordado, se corrige sin costo adicional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTAFOLIO / GALERÍA ===================== -->
+  <section class="section section--dark" id="portafolio">
+    <div class="container">
+      <span class="section-eyebrow">Trabajo reciente</span>
+      <h2 class="section-title">Algunos proyectos entregados</h2>
+
+      <div class="gallery">
+        <div class="gallery__item">
+          <div class="mockup mockup--browser mockup--sunset">
+            <div class="mockup__bar"><span></span><span></span><span></span></div>
+            <div class="mockup__body">
+              <div class="mockup__block mockup__block--lg"></div>
+              <div class="mockup__row"><div class="mockup__block"></div><div class="mockup__block"></div><div class="mockup__block"></div></div>
+            </div>
+          </div>
+          <h3>Estudio Mora — Arquitectura</h3>
+          <p>Sitio corporativo + portafolio de proyectos filtrable</p>
+        </div>
+        <div class="gallery__item">
+          <div class="mockup mockup--phone mockup--forest">
+            <div class="mockup__notch"></div>
+            <div class="mockup__body">
+              <div class="mockup__block mockup__block--sm"></div>
+              <div class="mockup__block mockup__block--sm"></div>
+              <div class="mockup__block mockup__block--sm"></div>
+            </div>
+          </div>
+          <h3>Casa Verbena — Restaurante</h3>
+          <p>Menú digital, reservas y ubicación integrada</p>
+        </div>
+        <div class="gallery__item">
+          <div class="mockup mockup--browser mockup--ocean">
+            <div class="mockup__bar"><span></span><span></span><span></span></div>
+            <div class="mockup__body">
+              <div class="mockup__block mockup__block--lg"></div>
+              <div class="mockup__row"><div class="mockup__block"></div><div class="mockup__block"></div></div>
+            </div>
+          </div>
+          <h3>Tienda Nómada — E-commerce</h3>
+          <p>Catálogo con más de 120 productos y pago con tarjeta</p>
+        </div>
+        <div class="gallery__item">
+          <div class="mockup mockup--tablet mockup--mono">
+            <div class="mockup__body">
+              <div class="mockup__block mockup__block--md"></div>
+              <div class="mockup__row"><div class="mockup__block"></div><div class="mockup__block"></div></div>
+            </div>
+          </div>
+          <h3>Clínica Dental Reyes</h3>
+          <p>Agenda de citas en línea integrada a WhatsApp</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PROMOCIONES ===================== -->
+  <section class="section" id="promociones">
+    <div class="container">
+      <span class="section-eyebrow">Promociones activas</span>
+      <h2 class="section-title">Buen momento para cerrar tu proyecto</h2>
+      <p class="section-lead">Cupo limitado por mes: aceptamos un número reducido de proyectos a la vez para poder darle seguimiento cercano a cada uno.</p>
+
+      <div class="promos">
+        <article class="promo-card promo-card--featured">
+          <span class="promo-card__badge">Cupo limitado</span>
+          <h3>Lanzamiento de temporada</h3>
+          <p class="promo-card__desc">15% de descuento en cualquier paquete para los próximos 5 proyectos que se agenden este mes.</p>
+          <div class="promo-card__countdown" id="countdown" aria-live="polite">
+            <div><span id="cd-days">00</span><small>días</small></div>
+            <div><span id="cd-hours">00</span><small>hrs</small></div>
+            <div><span id="cd-min">00</span><small>min</small></div>
+            <div><span id="cd-sec">00</span><small>seg</small></div>
+          </div>
+          <a href="#contacto" class="btn btn--primary btn--sm">Apartar mi lugar</a>
+        </article>
+
+        <article class="promo-card">
+          <span class="promo-card__badge promo-card__badge--alt">Paquete bundle</span>
+          <h3>Sitio + 3 meses de mantenimiento</h3>
+          <p class="promo-card__desc">Contrata el paquete Profesional o Corporativo y recibe 3 meses de mantenimiento (cambios de texto, imágenes y respaldo) sin costo — valor de $180 USD.</p>
+          <a href="#contacto" class="btn btn--ghost btn--sm">Quiero este bundle</a>
+        </article>
+
+        <article class="promo-card">
+          <span class="promo-card__badge promo-card__badge--alt">Por volumen</span>
+          <h3>¿Más de un sitio?</h3>
+          <p class="promo-card__desc">Agencias y franquicias: a partir del segundo sitio contratado en el mismo pedido, el siguiente tiene 20% de descuento. Útil para cadenas o marcas con varias sucursales.</p>
+          <a href="#contacto" class="btn btn--ghost btn--sm">Cotizar varios sitios</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PRECIOS ===================== -->
+  <section class="section section--dark" id="precios">
+    <div class="container">
+      <span class="section-eyebrow">Inversión</span>
+      <h2 class="section-title">Paquetes claros, sin letras chiquitas</h2>
+
+      <div class="pricing">
+        <article class="price-card">
+          <h3>Esencial</h3>
+          <p class="price-card__desc">Landing page de una sola sección, ideal para validar una oferta o campaña puntual.</p>
+          <div class="price-card__amount"><span>$1,000</span> USD</div>
+          <ul class="price-card__list">
+            <li>1 página / hasta 5 secciones</li>
+            <li>Diseño responsive</li>
+            <li>Formulario de contacto</li>
+            <li>SEO básico + SSL</li>
+            <li>Entrega en 10 días hábiles</li>
+          </ul>
+          <a href="#contacto" class="btn btn--outline btn--block">Elegir Esencial</a>
+        </article>
+
+        <article class="price-card price-card--highlight">
+          <span class="price-card__tag">Más contratado</span>
+          <h3>Profesional</h3>
+          <p class="price-card__desc">Sitio corporativo completo con varias páginas y panel de administración.</p>
+          <div class="price-card__amount"><span>$1,800</span> USD</div>
+          <ul class="price-card__list">
+            <li>Hasta 6 páginas</li>
+            <li>CMS para editar contenido</li>
+            <li>Integración con redes sociales</li>
+            <li>SEO on-page + Analytics</li>
+            <li>Entrega en 15 días hábiles</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary btn--block">Elegir Profesional</a>
+        </article>
+
+        <article class="price-card">
+          <h3>Corporativo / E-commerce</h3>
+          <p class="price-card__desc">Tienda en línea o plataforma con funciones a la medida y pagos integrados.</p>
+          <div class="price-card__amount"><span>desde $3,200</span> USD</div>
+          <ul class="price-card__list">
+            <li>Catálogo y carrito de compras</li>
+            <li>Pasarela de pago (Stripe / Mercado Pago)</li>
+            <li>Panel de administración de productos</li>
+            <li>SEO avanzado + velocidad optimizada</li>
+            <li>Entrega en 25–30 días hábiles</li>
+          </ul>
+          <a href="#contacto" class="btn btn--outline btn--block">Cotizar E-commerce</a>
+        </article>
+      </div>
+      <p class="pricing__note">Precios de referencia en USD; se factura el equivalente en moneda local. El alcance final se ajusta en la cotización según número de páginas, integraciones y contenido.</p>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIOS ===================== -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <span class="section-eyebrow">Casos de uso</span>
+      <h2 class="section-title">Lo que dicen quienes ya trabajaron con nosotros</h2>
+
+      <div class="testimonials">
+        <blockquote class="testimonial">
+          <p>"Pedí tres cotizaciones antes y todas eran plantillas con el logo cambiado. Con Newo Web me hicieron preguntas sobre cómo trabaja mi consultorio antes de diseñar nada. Se nota."</p>
+          <footer><strong>Dra. Renata Cabrera</strong><span>Clínica Dental Reyes</span></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"El sitio anterior tardaba como 8 segundos en cargar en el celular. El nuevo carga casi al instante y las reservas por WhatsApp subieron desde el primer mes."</p>
+          <footer><strong>Iván Torres</strong><span>Casa Verbena, restaurante</span></footer>
+        </blockquote>
+        <blockquote class="testimonial">
+          <p>"Necesitaba subir productos yo misma sin depender de nadie. Me dejaron un panel simple y un video explicando cada botón. Ya llevo meses actualizando el catálogo sola."</p>
+          <footer><strong>Paola Jiménez</strong><span>Tienda Nómada</span></footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FAQ ===================== -->
+  <section class="section section--dark" id="faq">
+    <div class="container container--narrow">
+      <span class="section-eyebrow">Dudas frecuentes</span>
+      <h2 class="section-title">Preguntas antes de cotizar</h2>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿El precio incluye hosting y dominio?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>No están incluidos en el precio base porque cada cliente tiene necesidades distintas de capacidad y correo corporativo. Te ayudamos a elegir y configurar el hosting adecuado sin costo por la asesoría.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿Cuánto tiempo tarda mi sitio en estar listo?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>Entre 10 y 30 días hábiles según el paquete, contados desde que recibimos el contenido (textos, imágenes, logo) y se aprueba la propuesta de diseño.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿Puedo pedir cambios después de la entrega?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>Sí. Los primeros 30 días incluyen ajustes menores sin costo (textos, colores, imágenes). Después puedes contratar un plan de mantenimiento mensual o pedir ajustes puntuales por cotización.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿Trabajan con WordPress o solo código a la medida?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>Ambos. Si necesitas que tú mismo publiques contenido con frecuencia, WordPress suele ser la mejor opción. Si priorizas velocidad y un diseño muy específico, recomendamos código a la medida.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿Cómo es la forma de pago?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>50% para reservar el proyecto e iniciar el diseño, y 50% restante contra entrega, antes de publicar el sitio. Aceptamos transferencia, tarjeta y depósito.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-item__q" aria-expanded="false">
+            ¿Qué pasa si no me convence el diseño inicial?
+            <span class="faq-item__icon"></span>
+          </button>
+          <div class="faq-item__a"><p>Antes de programar nada, presentamos una propuesta visual de la página principal. Incluye hasta 2 rondas de ajustes de diseño sin costo antes de pasar a desarrollo.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACTO ===================== -->
+  <section class="section" id="contacto">
+    <div class="container">
+      <span class="section-eyebrow">Hablemos</span>
+      <h2 class="section-title">Cuéntanos qué necesitas</h2>
+      <p class="section-lead">Escríbenos por el medio que prefieras — respondemos cotizaciones en menos de 24 horas hábiles.</p>
+
+      <div class="contact-grid">
+
+        <div class="contact-channels">
+          <a class="contact-card" href="mailto:newoweb.studio@gmail.com" target="_blank" rel="noopener">
+            <span class="contact-card__icon contact-card__icon--mail">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+            </span>
+            <span class="contact-card__text">
+              <strong>Correo</strong>
+              <span>newoweb.studio@gmail.com</span>
+            </span>
+            <span class="contact-card__arrow">→</span>
+          </a>
+
+          <a class="contact-card" href="https://wa.me/525540539656" target="_blank" rel="noopener">
+            <span class="contact-card__icon contact-card__icon--phone">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 3a2 2 0 0 1-.4 2.1L8 10.3a16 16 0 0 0 6 6l1.5-1.5a2 2 0 0 1 2.1-.4c1 .4 2 .6 3 .7a2 2 0 0 1 1.7 2.1z"/></svg>
+            </span>
+            <span class="contact-card__text">
+              <strong>Teléfono / WhatsApp</strong>
+              <span>+52 55 4053 9656</span>
+            </span>
+            <span class="contact-card__arrow">→</span>
+          </a>
+
+          <a class="contact-card" href="https://instagram.com/newostudio.web" target="_blank" rel="noopener">
+            <span class="contact-card__icon contact-card__icon--ig">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <span class="contact-card__text">
+              <strong>Instagram</strong>
+              <span>@newostudio.web</span>
+            </span>
+            <span class="contact-card__arrow">→</span>
+          </a>
+
+          <a class="contact-card" href="https://facebook.com/NewoStudioWeb" target="_blank" rel="noopener">
+            <span class="contact-card__icon contact-card__icon--fb">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h-2a5 5 0 0 0-5 5v3H6v4h2v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg>
+            </span>
+            <span class="contact-card__text">
+              <strong>Facebook</strong>
+              <span>NewoStudioWeb</span>
+            </span>
+            <span class="contact-card__arrow">→</span>
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="name">Nombre</label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="email">Correo</label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="phone">Teléfono</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="field">
+              <label for="package">Paquete de interés</label>
+              <select id="package" name="package">
+                <option value="esencial">Esencial — $1,000 USD</option>
+                <option value="profesional">Profesional — $1,800 USD</option>
+                <option value="ecommerce">Corporativo / E-commerce — desde $3,200 USD</option>
+                <option value="no-seguro">Aún no estoy seguro</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="message">Cuéntanos sobre tu proyecto</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--block btn--lg">Enviar solicitud</button>
+          <p class="contact-form__status" id="formStatus" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#inicio" class="brand">
+        <svg viewBox="0 0 64 64" width="34" height="34"><rect width="64" height="64" rx="16" fill="#161618"/><path d="M14 20h6l6 22 6-22h4l6 22 6-22h6l-9 30h-6l-6-21-6 21h-6z" fill="#FF6A2B"/></svg>
+        <span class="brand__text">NEWO<span>WEB</span></span>
+      </a>
+      <p>Diseño y desarrollo web a la medida. Ciudad de México, atención remota a todo Latinoamérica.</p>
+      <div class="footer__social">
+        <a href="https://instagram.com/newostudio.web" target="_blank" rel="noopener" aria-label="Instagram Newo Web">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://facebook.com/NewoStudioWeb" target="_blank" rel="noopener" aria-label="Facebook Newo Web">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M15 3h-2a5 5 0 0 0-5 5v3H6v4h2v6h4v-6h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="mailto:newoweb.studio@gmail.com" aria-label="Correo Newo Web">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Navegación</h4>
+      <a href="#servicios">Servicios</a>
+      <a href="#stack">Stack</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#precios">Precios</a>
+      <a href="#faq">FAQ</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Contacto directo</h4>
+      <a href="mailto:newoweb.studio@gmail.com">newoweb.studio@gmail.com</a>
+      <a href="https://wa.me/525540539656">+52 55 4053 9656</a>
+      <a href="https://instagram.com/newostudio.web">@newostudio.web</a>
+      <a href="https://facebook.com/NewoStudioWeb">NewoStudioWeb</a>
+    </div>
+  </div>
+  <div class="footer__bottom container">
+    <span>© <span id="year"></span> Newo Web Studio. Todos los derechos reservados.</span>
+  </div>
+</footer>
+
+<a href="https://wa.me/525540539656" class="whatsapp-fab" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" width="26" height="26" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20zm4.4-5.9c-.2-.1-1.4-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.6.8-.8 1-.1.2-.3.2-.5.1-1.5-.7-2.5-1.3-3.4-2.9-.3-.4.3-.4.7-1.3.1-.2 0-.4 0-.5-.1-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-1 1-1 2.3s1 2.7 1.1 2.9c.1.2 2 3 4.8 4.2.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3z"/></svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
